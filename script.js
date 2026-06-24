@@ -134,12 +134,12 @@
     document.getElementById("pay_amount").innerHTML = fmt(total);
 
     // Build UPI deep link with amount, name, order ref pre-filled
-    const upiLink = "upi://pay"
-      + "?pa=" + encodeURIComponent(UPI_ID)
-      + "&pn=" + encodeURIComponent("Rajath Kumar S")
-      + "&am=" + total
-      + "&cu=INR"
-      + "&tn=" + encodeURIComponent("Order " + orderRef);
+    const upiLink =
+      `upi://pay?pa=${encodeURIComponent(UPI_ID)}` +
+      `&pn=${encodeURIComponent("Rajath Kumar S")}` +
+      `&am=${Number(total).toFixed(2)}` +
+      `&cu=INR` +
+      `&tn=${encodeURIComponent(`Order ${orderRef}`)}`;
 
     document.getElementById("upiDeepLink").href = upiLink;
     document.getElementById("upiPayAmt").textContent = fmt(total);
