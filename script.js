@@ -3,7 +3,7 @@
   const BOOK_PRICE         = 250;
   const DELIVERY_KARNATAKA = 60;
   const DELIVERY_OTHER     = 80;
-  const UPI_ID             = "9741813787@ybl";         // REPLACE
+  const UPI_ID             = "rajath1mukambhike@okicici";         // REPLACE
   const WHATSAPP_NUMBER    = "917892099079";           // REPLACE
   const GOOGLE_SCRIPT_URL  = "https://script.google.com/macros/s/AKfycbxwdgFrMXDiQn-MdnhsnP9E3t1wFPjBqpkkoxnbSqD4eT8p0bwfLCbXMvR9UxPeCI1wWQ/exec"; // REPLACE
   // ═════════════════════════════
